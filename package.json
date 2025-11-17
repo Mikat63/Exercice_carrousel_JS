@@ -1,0 +1,17 @@
+{
+  "name": "carroussel",
+  "version": "1.0.0",
+  "description": "Carrousel\r Créez un bouton\r Au clic du bouton une image apparaît\r Quand je clic à droite de l'image, une autre image apparaît\r bonus : faire un effet de transition\r Si je clic à droite de l'image une troisième apparaît, si je clic à gauche la précédente apparaît\r ⚠️ interdiction d'utiliser les carrousels des frameworks css !",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.17"
+  }
+}

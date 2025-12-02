@@ -17,13 +17,53 @@
 
     <title>Carrousel</title>
   </head>
-  <body>
+  <body class="bg-neutral-800">
     <header class="flex justify-center py-6 px-3">
-      <h1 class="text-black text-3xl sm:text-4xl md:text-5xl">hover Size</h1>
+      <h1 class="text-white text-3xl sm:text-4xl">Carrousel</h1>
     </header>
 
     <main>
-      <div class="p-11"></div>
+      <div class="p-8 flex flex-col items-center w-full">
+        <div class="carrousel relative overflow-hidden w-[90%] aspect-video">
+          <div
+            class="img_container w-full h-full flex transition-transform duration-500"
+          >
+            <img
+              class="min-w-full"
+              src="img/MOUNTAIN.jpg"
+              alt="Picture of a mountain"
+            />
+            <img
+              class="min-w-full"
+              src="img/cloud.jpg"
+              alt="A men front clouds"
+            />
+            <img
+              class="min-w-full"
+              src="img/horizon.jpg"
+              alt="A person with the horizon during sunset"
+            />
+          </div>
+          <div
+            class="z-20 absolute flex flex-col items-center left-2 top-1/2 -translate-y-1/2 sm:left-4 md:left-6"
+          >
+            <button
+              class="btn_prev flex-col w-6 h-6 sm:w-14 sm:h-14 lg:w-18 lg:h-18 bg-white/40 hover:bg-white hover:scale-110 transition-all text-black text-2xl sm:text-3xl md:text-4xl flex items-center justify-center rounded"
+            >
+              ←
+            </button>
+          </div>
+          <div
+            class="z-20 absolute flex flex-col items-center right-2 top-1/2 -translate-y-1/2 sm:right-4 md:right-6"
+          >
+            <button
+              class="btn_next w-6 h-6 sm:w-14 sm:h-14 lg:w-18 lg:h-18 bg-white/40 hover:bg-white hover:scale-110 transition-all text-black text-2xl sm:text-3xl md:text-4xl flex items-center justify-center rounded"
+            >
+              →
+            </button>
+          </div>
+        </div>
+      </div>
     </main>
   </body>
 </html>
